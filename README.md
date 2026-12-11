@@ -72,7 +72,7 @@ from source:
 
 ```sh
 cargo build --release
-cargo test                      # 96 unit/integration tests, no wasm needed
+cargo test                      # 100 unit/integration tests, no wasm needed
 bash ci/smoke.sh                # full e2e: builds a real wasm guest
                                 # (needs the wasm32-wasip1 target) and runs
                                 # hostile-tool scenarios + audit assertions
